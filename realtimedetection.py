@@ -9,7 +9,7 @@ model = model_from_json(model_json)
 
 model.load_weights("emotiondetector.h5")
 # Use OpenCV's packaged haarcascade path (works across systems) instead of a user-specific absolute path
-haar_file = cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
+haar_file = cv2.data.haarcascades + "haarcascade_frontal      face_default.xml"
 face_cascade = cv2.CascadeClassifier(haar_file)
 
 
